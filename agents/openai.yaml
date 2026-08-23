@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remote Server Workflow"
+  short_description: "Configure SSH keys and manage remote Git projects"
+  default_prompt: "Use $remote-server-workflow to configure or safely work on my remote Linux project."
